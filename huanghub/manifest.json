@@ -1,0 +1,155 @@
+{
+  "name": "小白HGhub插件合集",
+  "plugins": [
+    {
+      "id": "heiliao",
+      "name": "黑料资源站",
+      "version": "1.0.0",
+      "url": "heiliao.js"
+    },
+    {
+      "id": "baoliao91",
+      "name": "91爆料",
+      "version": "1.0.0",
+      "url": "baoliao91.js"
+    },
+    {
+      "id": "hlcgw",
+      "name": "吃瓜爆料网",
+      "version": "1.0.0",
+      "url": "hlcgw.js"
+    },
+    {
+      "id": "cg51",
+      "name": "51吃瓜网",
+      "version": "1.0.0",
+      "url": "cg51.js"
+    },
+    {
+      "id": "getav",
+      "name": "GetAV",
+      "version": "1.0.1",
+      "url": "getav.js"
+    },
+    {
+      "id": "zhubo",
+      "name": "主播视频",
+      "version": "1.0.0",
+      "url": "zhubo.js"
+    },
+    {
+      "id": "xiangnaier",
+      "name": "香奶儿",
+      "version": "1.0.0",
+      "url": "xiangnaier.js"
+    },
+    {
+      "id": "caiji",
+      "name": "采集站合集",
+      "version": "1.0.0",
+      "url": "caiji.js"
+    },
+    {
+      "id": "gaokao",
+      "name": "高考模拟",
+      "version": "1.0.0",
+      "url": "gaokao.js"
+    },
+    {
+      "id": "kkav",
+      "name": "看看AV",
+      "version": "1.0.0",
+      "url": "kkav.js"
+    },
+    {
+      "id": "kp992",
+      "name": "992KP快乐看片",
+      "version": "1.0.0",
+      "url": "kp992.js"
+    },
+    {
+      "id": "jp618",
+      "name": "618精品",
+      "version": "1.0.0",
+      "url": "jp618.js"
+    },
+    {
+      "id": "av6k",
+      "name": "AV6K",
+      "version": "1.0.0",
+      "url": "av6k.js"
+    },
+    {
+      "id": "hgai",
+      "name": "黄瓜AI",
+      "version": "1.0.0",
+      "url": "hgai.js"
+    },
+    {
+      "id": "wuse",
+      "name": "吾色",
+      "version": "1.0.0",
+      "url": "wuse.js"
+    },
+    {
+      "id": "tt5g",
+      "name": "5G天天爽",
+      "version": "1.0.0",
+      "url": "tt5g.js"
+    },
+    {
+      "id": "smman",
+      "name": "SM涩漫",
+      "version": "1.0.0",
+      "url": "smman.js"
+    },
+    {
+      "id": "jq91",
+      "name": "91JQ就要激情",
+      "version": "1.0.0",
+      "url": "jq91.js"
+    },
+    {
+      "id": "xsav",
+      "name": "XSAV",
+      "version": "1.0.0",
+      "url": "xsav.js"
+    },
+    {
+      "id": "mrds",
+      "name": "每日大赛",
+      "version": "1.0.0",
+      "url": "mrds.js"
+    },
+    {
+      "id": "misszh",
+      "name": "Miss中文站",
+      "version": "1.0.0",
+      "url": "misszh.js"
+    },
+    {
+      "id": "qqqq51",
+      "name": "51青青青青",
+      "version": "1.0.0",
+      "url": "qqqq51.js"
+    },
+    {
+      "id": "laopao",
+      "name": "老炮",
+      "version": "1.0.0",
+      "url": "laopao.js"
+    },
+    {
+      "id": "miquan",
+      "name": "秘圈",
+      "version": "1.0.0",
+      "url": "miquan.js"
+    },
+    {
+      "id": "lulu",
+      "name": "噜噜视频",
+      "version": "1.0.0",
+      "url": "lulu.js"
+    }
+  ]
+}
