@@ -1,4 +1,4 @@
-// 四虎 — HGhub 插件 v1.0.0（HPP protocol 1，单文件 ES 模块）
+// 四虎 — HGhub 插件 v1.0.1（HPP protocol 1，单文件 ES 模块）
 // 导入：插件中心→导入与订阅→直接选本文件 4hu.js（单文件直导入）；
 // 或与 manifest.json 放同一专用目录，用「选择列表所在目录」授权后点 manifest.json。
 // 本插件 mature=true，导入后若不显示：设置→内容范围选「完整」。
@@ -14,6 +14,12 @@
 // UA/Referer 头、不声明 transform。播放 m3u8 相对路径按面包屑
 // 分区拼 CDN 池（国产/女优/电影三池），多 CDN + MP4 直链用
 // servers 表达；地址无已知过期时间，不编造 expiresAt。
+// v1.0.1 修复分类页超时：分类页会并发调用全部 24 个分类，
+// v1.0.0 每类串行等静态源(8s)+多个动态域名，总预算 22s 贴着
+// 宿主 25s 上限，手机网络慢即超时且运行时被重建。现改为全局
+// 最多 4 个请求并发+同 URL 合并、单请求上限 6s、分类总预算
+// 13s、动态回退只试 1 条活线路、分类第一页结果落盘缓存
+// 30 分钟(10 分钟内直接返回)、黑名单只拉 1 页、AES 查表加速。
 // 分类最新+23，排除热门探花(142)及图文/小说/广告类
 // (10/11/13/14/16/17/18/20)：分类栏不展示，最新列表用排除
 // 分类前两页 id 黑名单（落盘 2 小时）+ 敏感标题词过滤，搜索按
@@ -28,7 +34,7 @@ const TITLE_BLOCK =
 export const meta = {
   id: "4hu",
   name: "四虎",
-  version: "1.0.0",
+  version: "1.0.1",
   protocol: 1,
   description: "四虎 · 最新+23 分类 · 加密关键词搜索 · 静态 JSON 优先+动态域名自动学习 · 多 CDN 线路播放",
   kind: "source",
@@ -247,6 +253,15 @@ export default function (hg) {
     return p & 0xff;
   }
 
+  var MUL = {};
+  (function () {
+    for (const m of [2, 3, 9, 11, 13, 14]) {
+      const tab = new Array(256);
+      for (let i = 0; i < 256; i++) tab[i] = gmul(i, m);
+      MUL[m] = tab;
+    }
+  })();
+
   function aes256KeySchedule(keyBytes) {
     var nk = 8, nr = 14, totalWords = 4 * (nr + 1);
     var w = new Array(totalWords * 4);
@@ -298,10 +313,10 @@ export default function (hg) {
       if (r < 14) {
         for (i = 0; i < 16; i += 4) {
           a0 = s[i]; a1 = s[i + 1]; a2 = s[i + 2]; a3 = s[i + 3];
-          s[i]     = gmul(a0, 2) ^ gmul(a1, 3) ^ a2 ^ a3;
-          s[i + 1] = a0 ^ gmul(a1, 2) ^ gmul(a2, 3) ^ a3;
-          s[i + 2] = a0 ^ a1 ^ gmul(a2, 2) ^ gmul(a3, 3);
-          s[i + 3] = gmul(a0, 3) ^ a1 ^ a2 ^ gmul(a3, 2);
+          s[i]     = MUL[2][a0] ^ MUL[3][a1] ^ a2 ^ a3;
+          s[i + 1] = a0 ^ MUL[2][a1] ^ MUL[3][a2] ^ a3;
+          s[i + 2] = a0 ^ a1 ^ MUL[2][a2] ^ MUL[3][a3];
+          s[i + 3] = MUL[3][a0] ^ a1 ^ a2 ^ MUL[2][a3];
         }
       }
       addRoundKey(s, rk, r);
@@ -323,10 +338,10 @@ export default function (hg) {
       if (r > 0) {
         for (i = 0; i < 16; i += 4) {
           a0 = s[i]; a1 = s[i + 1]; a2 = s[i + 2]; a3 = s[i + 3];
-          s[i]     = gmul(a0, 14) ^ gmul(a1, 11) ^ gmul(a2, 13) ^ gmul(a3, 9);
-          s[i + 1] = gmul(a0, 9)  ^ gmul(a1, 14) ^ gmul(a2, 11) ^ gmul(a3, 13);
-          s[i + 2] = gmul(a0, 13) ^ gmul(a1, 9)  ^ gmul(a2, 14) ^ gmul(a3, 11);
-          s[i + 3] = gmul(a0, 11) ^ gmul(a1, 13) ^ gmul(a2, 9)  ^ gmul(a3, 14);
+          s[i]     = MUL[14][a0] ^ MUL[11][a1] ^ MUL[13][a2] ^ MUL[9][a3];
+          s[i + 1] = MUL[9][a0]  ^ MUL[14][a1] ^ MUL[11][a2] ^ MUL[13][a3];
+          s[i + 2] = MUL[13][a0] ^ MUL[9][a1]  ^ MUL[14][a2] ^ MUL[11][a3];
+          s[i + 3] = MUL[11][a0] ^ MUL[13][a1] ^ MUL[9][a2]  ^ MUL[14][a3];
         }
       }
     }
@@ -405,16 +420,63 @@ export default function (hg) {
     if (current) push(current.url);
     push(await storageGet("line"));
     push(SITE_ORIGIN);
-    push(ALT_ORIGIN);
+    // www.4hu.tv 实测空响应/Cloudflare，只会白等一个超时，不再试
     return out;
   }
 
   // ---------- 接口请求（信封解密，成功域名学习落盘） ----------
 
   const payloadCache = new Map();
+  const inflight = new Map();
+  // 分类页并发调用全部 24 个分类：全局最多 4 个请求在飞，
+  // 其余排队；排队超 12s 直接快速失败让用户点重试，
+  // 好过撞宿主超时把运行时拖重建。
+  let fetchActive = 0;
+  const fetchQueue = [];
+  function acquireFetchSlot() {
+    if (fetchActive < 4) { fetchActive++; return Promise.resolve(); }
+    return new Promise((resolve, reject) => {
+      const waiter = { resolve, reject, timer: null };
+      waiter.timer = setTimeout(() => {
+        const i = fetchQueue.indexOf(waiter);
+        if (i > -1) fetchQueue.splice(i, 1);
+        const e = new Error("加载排队超时，请点重试");
+        e.code = "BUSY";
+        reject(e);
+      }, 12000);
+      fetchQueue.push(waiter);
+    });
+  }
+  function releaseFetchSlot() {
+    const waiter = fetchQueue.shift();
+    if (waiter) {
+      clearTimeout(waiter.timer);
+      waiter.resolve(); // 槽位直接转交，fetchActive 不变
+    } else if (fetchActive > 0) {
+      fetchActive--;
+    }
+  }
+
   async function fetchEnvelope(url, ctx, timeoutMs) {
     const hit = payloadCache.get(url);
     if (hit && Date.now() - hit.t < hit.ttl) return hit.v;
+    const flying = inflight.get(url);
+    if (flying) return flying;
+    const job = fetchEnvelopeOnce(url, ctx, timeoutMs);
+    inflight.set(url, job);
+    try { return await job; } finally { inflight.delete(url); }
+  }
+
+  async function fetchEnvelopeOnce(url, ctx, timeoutMs) {
+    await acquireFetchSlot();
+    try {
+      return await fetchEnvelopeInner(url, ctx, timeoutMs);
+    } finally {
+      releaseFetchSlot();
+    }
+  }
+
+  async function fetchEnvelopeInner(url, ctx, timeoutMs) {
     const res = await hg.http.fetch({
       url,
       method: "GET",
@@ -426,7 +488,7 @@ export default function (hg) {
         "Accept-Language": "zh-CN,zh;q=0.9",
       },
       responseType: "text",
-      timeoutMs: Math.max(2000, Math.min(9000, timeoutMs || 8000)),
+      timeoutMs: Math.max(2000, Math.min(6000, timeoutMs || 6000)),
       credentials: "omit",
       signal: ctx && ctx.signal,
     });
@@ -454,17 +516,20 @@ export default function (hg) {
 
   async function fetchDecrypted(urls, ctx, budgetMs) {
     const startedAt = Date.now();
-    const budget = budgetMs || 22000;
+    const budget = budgetMs || 13000;
     const deadline =
       ctx && typeof ctx.deadline === "number" ? ctx.deadline : startedAt + budget;
     let lastError = null;
     for (const url of urls) {
       const remain = Math.min(deadline, startedAt + budget) - Date.now();
-      if (remain < 2500) break;
+      if (remain < 2000) break;
       try {
-        return await fetchEnvelope(url, ctx, Math.min(8000, remain - 1000));
+        return await fetchEnvelope(url, ctx, Math.min(6000, remain - 500));
       } catch (e) {
         if (e && e.code === "CANCELLED") throw e;
+        if (e && e.code === "BUSY") {
+          throw new hg.PluginError("NETWORK", "四虎加载忙，请点重试");
+        }
         lastError = e;
       }
     }
@@ -489,10 +554,10 @@ export default function (hg) {
     }
     const ids = {};
     try {
-      const pages = await Promise.all([1, 2].map(async (p) => {
+      const pages = await Promise.all([1].map(async (p) => {
         try {
           return await fetchEnvelope(
-            JSON_BASE + "/category/142-" + p + ".json", ctx, 6000);
+            JSON_BASE + "/category/142-" + p + ".json", ctx, 5000);
         } catch (e) {
           if (e && e.code === "CANCELLED") throw e;
           return null;
@@ -557,7 +622,33 @@ export default function (hg) {
     return isFinite(p) && p > 0 ? p : 1;
   };
 
+  // 分类第一页落盘缓存：运行时重建后内存缓存全丢，落盘的
+  // 还在；10 分钟内直接返回，过期先拉新、拉不到用旧的兜底。
   async function catalogList(catId, page, ctx) {
+    if (page !== 1) return catalogListFresh(catId, page, ctx);
+    const saved = await storageGet("catcache:" + catId);
+    const usable = saved && Array.isArray(saved.items) && saved.items.length;
+    if (usable && Date.now() - (saved.t || 0) < 600000) {
+      return { items: saved.items, next: saved.next || null, total: saved.total };
+    }
+    try {
+      const result = await catalogListFresh(catId, page, ctx);
+      if (result.items.length) {
+        await storageSet("catcache:" + catId, {
+          t: Date.now(), items: result.items,
+          next: result.next || null, total: result.total,
+        }, 1800);
+      }
+      return result;
+    } catch (e) {
+      if (usable && !(e && e.code === "CANCELLED")) {
+        return { items: saved.items, next: saved.next || null, total: saved.total };
+      }
+      throw e;
+    }
+  }
+
+  async function catalogListFresh(catId, page, ctx) {
     const cat = CATEGORIES.filter((c) => c.id === catId)[0];
     if (!cat) {
       throw new hg.PluginError("INVALID_ARGUMENT", "四虎没有分类 " + catId);
@@ -578,8 +669,10 @@ export default function (hg) {
       return { items: mapList(combined, "最新", deny), next: null };
     }
     const urls = [JSON_BASE + "/category/" + cat.id + "-" + page + ".json"];
-    for (const origin of await dynamicOrigins()) {
-      urls.push(origin + "/api/v2/category?category=" + cat.id + "&page=" + page);
+    // 动态回退只试最靠前的一条活线路，避免串行等多个超时
+    const origins = await dynamicOrigins();
+    if (origins.length) {
+      urls.push(origins[0] + "/api/v2/category?category=" + cat.id + "&page=" + page);
     }
     const data = await fetchDecrypted(urls, ctx);
     const list = data && Array.isArray(data.data) ? data.data
@@ -609,7 +702,7 @@ export default function (hg) {
           encodeURIComponent(encKw) + "&classid=0&page=" + page);
       }
     }
-    const data = await fetchDecrypted(urls, ctx, 24000);
+    const data = await fetchDecrypted(urls, ctx, 18000);
     const list = data && Array.isArray(data.data) ? data.data : [];
     const kept = list.filter((it) => !isBlockedItem(it, null));
     // 搜索结果无 titlepic，给前 6 条并行补详情封面（静态站并行较慢，
@@ -676,7 +769,7 @@ export default function (hg) {
       if (saved && saved.video && saved.video.title) return saved.video;
     }
     const urls = [JSON_BASE + "/video/" + encodeURIComponent(cid) + ".json"];
-    for (const origin of await dynamicOrigins()) {
+    for (const origin of (await dynamicOrigins()).slice(0, 2)) {
       urls.push(origin + "/api/v2/video?avkey=" + encodeURIComponent(cid));
     }
     const video = await fetchDecrypted(urls, ctx);
@@ -773,21 +866,22 @@ export default function (hg) {
   return {
     home: {
       async getSections(params, ctx) {
-        const latest = await catalogList("latest", 1, ctx);
+        const [latest, hot] = await Promise.all([
+          catalogList("latest", 1, ctx),
+          catalogList("64", 1, ctx).catch((e) => {
+            if (e && e.code === "CANCELLED") throw e;
+            return null;
+          }),
+        ]);
         const sections = [{
           id: "latest", title: "最新", layout: "row",
           imageAspect: "landscape", items: latest.items.slice(0, 20), more: true,
         }];
-        try {
-          const hot = await catalogList("64", 1, ctx);
-          if (hot.items.length) {
-            sections.push({
-              id: "64", title: "国产传媒", layout: "row",
-              imageAspect: "landscape", items: hot.items.slice(0, 20), more: true,
-            });
-          }
-        } catch (e) {
-          if (e && e.code === "CANCELLED") throw e;
+        if (hot && hot.items.length) {
+          sections.push({
+            id: "64", title: "国产传媒", layout: "row",
+            imageAspect: "landscape", items: hot.items.slice(0, 20), more: true,
+          });
         }
         return { items: sections, next: null };
       },
