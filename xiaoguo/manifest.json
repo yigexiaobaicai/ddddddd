@@ -150,6 +150,66 @@
       "name": "黑料资源站",
       "version": "1.0.2",
       "url": "黑料资源站_小果插件_v1.0.2.zip"
+    },
+    {
+      "id": "djjh",
+      "name": "短剧聚合",
+      "version": "1.0.4",
+      "url": "短剧聚合_小果插件_v1.0.4.zip"
+    },
+    {
+      "id": "getavco",
+      "name": "GetAV",
+      "version": "1.0.13",
+      "url": "GetAV_小果插件_v1.0.13.zip"
+    },
+    {
+      "id": "beabox",
+      "name": "笔盒",
+      "version": "1.0.1",
+      "url": "笔盒_小果插件_v1.0.1.zip"
+    },
+    {
+      "id": "niuniu",
+      "name": "牛牛视频",
+      "version": "1.1.1",
+      "url": "牛牛视频_小果插件_v1.1.1.zip"
+    },
+    {
+      "id": "guazi",
+      "name": "瓜子视频",
+      "version": "1.2.0",
+      "url": "瓜子视频_小果插件_v1.2.0.zip"
+    },
+    {
+      "id": "hsckpw",
+      "name": "黄色仓库 (hsck.pw)",
+      "version": "1.0.0",
+      "url": "黄色仓库hsckpw_小果插件_v1.0.0.zip"
+    },
+    {
+      "id": "hsckzy",
+      "name": "黄色仓库资源站",
+      "version": "1.0.1",
+      "url": "黄色仓库资源站_小果插件_v1.0.1.zip"
+    },
+    {
+      "id": "jipinvip",
+      "name": "新极品资源站",
+      "version": "1.0.1",
+      "url": "新极品资源站_小果插件_v1.0.1.zip"
+    },
+    {
+      "id": "jp98",
+      "name": "精品98",
+      "version": "1.0.1",
+      "url": "精品98_小果插件_v1.0.1.zip"
+    },
+    {
+      "id": "youzi",
+      "name": "柚子短剧",
+      "version": "1.0.5",
+      "url": "柚子短剧_小果插件_v1.0.5.zip"
     }
   ]
 }
