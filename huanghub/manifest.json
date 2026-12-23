@@ -186,6 +186,66 @@
       "name": "奥斯卡资源网",
       "version": "1.0.0",
       "url": "aosikazy.js"
+    },
+    {
+      "id": "djjh",
+      "name": "短剧聚合",
+      "version": "1.0.0",
+      "url": "djjh.js"
+    },
+    {
+      "id": "getavco",
+      "name": "GetAV（原版）",
+      "version": "1.0.0",
+      "url": "getavco.js"
+    },
+    {
+      "id": "beabox",
+      "name": "笔盒",
+      "version": "1.0.0",
+      "url": "beabox.js"
+    },
+    {
+      "id": "niuniu",
+      "name": "牛牛视频",
+      "version": "1.0.0",
+      "url": "niuniu.js"
+    },
+    {
+      "id": "guazi",
+      "name": "瓜子视频",
+      "version": "1.0.0",
+      "url": "guazi.js"
+    },
+    {
+      "id": "hsckpw",
+      "name": "黄色仓库",
+      "version": "1.0.0",
+      "url": "hsckpw.js"
+    },
+    {
+      "id": "hsckzy",
+      "name": "黄色仓库资源站",
+      "version": "1.0.0",
+      "url": "hsckzy.js"
+    },
+    {
+      "id": "jipinvip",
+      "name": "新极品资源站",
+      "version": "1.0.0",
+      "url": "jipinvip.js"
+    },
+    {
+      "id": "jp98",
+      "name": "精品98",
+      "version": "1.0.0",
+      "url": "jp98.js"
+    },
+    {
+      "id": "youzi",
+      "name": "柚子短剧",
+      "version": "1.0.0",
+      "url": "youzi.js"
     }
   ]
 }
