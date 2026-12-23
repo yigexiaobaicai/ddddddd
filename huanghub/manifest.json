@@ -150,6 +150,42 @@
       "name": "噜噜视频",
       "version": "1.0.0",
       "url": "lulu.js"
+    },
+    {
+      "id": "baoliao91-legacy",
+      "name": "91爆料·吃瓜(旧版)",
+      "version": "1.0.0",
+      "url": "baoliao91-legacy.js"
+    },
+    {
+      "id": "guochanheiliao",
+      "name": "国产黑料",
+      "version": "1.0.0",
+      "url": "guochanheiliao.js"
+    },
+    {
+      "id": "4hu",
+      "name": "四虎",
+      "version": "1.0.0",
+      "url": "4hu.js"
+    },
+    {
+      "id": "sex8zy",
+      "name": "杏吧资源",
+      "version": "1.0.0",
+      "url": "sex8zy.js"
+    },
+    {
+      "id": "xyezy",
+      "name": "星夜资源站",
+      "version": "1.0.0",
+      "url": "xyezy.js"
+    },
+    {
+      "id": "aosikazy",
+      "name": "奥斯卡资源网",
+      "version": "1.0.0",
+      "url": "aosikazy.js"
     }
   ]
 }
