@@ -1,0 +1,155 @@
+{
+  "name": "小白小果插件合集",
+  "plugins": [
+    {
+      "id": "51cg",
+      "name": "51吃瓜网",
+      "version": "1.2.1",
+      "url": "51吃瓜网_小果插件_v1.2.1.zip"
+    },
+    {
+      "id": "51qqqq",
+      "name": "51青青青青",
+      "version": "1.0.1",
+      "url": "51青青青青_小果插件_v1.0.1.zip"
+    },
+    {
+      "id": "5gtt",
+      "name": "5G天天爽",
+      "version": "1.0.1",
+      "url": "5G天天爽_小果插件_v1.0.1.zip"
+    },
+    {
+      "id": "jp618",
+      "name": "618精品",
+      "version": "1.1.2",
+      "url": "618精品_小果插件_v1.1.2.zip"
+    },
+    {
+      "id": "91jq",
+      "name": "91JQ就要激情",
+      "version": "1.0.0",
+      "url": "91JQ_小果插件_v1.0.0.zip"
+    },
+    {
+      "id": "91baoliao",
+      "name": "91爆料·吃瓜",
+      "version": "1.2.0",
+      "url": "91爆料_小果插件_v1.2.0.zip"
+    },
+    {
+      "id": "992kp",
+      "name": "992KP快乐看片",
+      "version": "1.0.0",
+      "url": "992KP快乐看片_小果插件_v1.0.0.zip"
+    },
+    {
+      "id": "av6k",
+      "name": "AV6K",
+      "version": "1.0.0",
+      "url": "AV6K_小果插件_v1.0.0.zip"
+    },
+    {
+      "id": "getav",
+      "name": "GetAV",
+      "version": "1.0.3",
+      "url": "GetAV_小果插件_v1.0.3.zip"
+    },
+    {
+      "id": "misszh",
+      "name": "Miss中文站",
+      "version": "1.0.3",
+      "url": "Miss中文站_小果插件_v1.0.3.zip"
+    },
+    {
+      "id": "smman",
+      "name": "SM涩漫",
+      "version": "1.0.0",
+      "url": "SM涩漫_小果插件_v1.0.0.zip"
+    },
+    {
+      "id": "xsav",
+      "name": "XSAV",
+      "version": "1.0.5",
+      "url": "XSAV_小果插件_v1.0.5.zip"
+    },
+    {
+      "id": "zhuboshipin",
+      "name": "主播视频",
+      "version": "1.0.8",
+      "url": "主播视频_小果插件_v1.0.8.zip"
+    },
+    {
+      "id": "hlcgw",
+      "name": "吃瓜爆料网",
+      "version": "2.0.0",
+      "url": "吃瓜爆料网_小果插件_v2.0.0.zip"
+    },
+    {
+      "id": "wuse",
+      "name": "吾色",
+      "version": "1.0.4",
+      "url": "吾色_小果插件_v1.0.4.zip"
+    },
+    {
+      "id": "lulu",
+      "name": "噜噜视频",
+      "version": "1.0.5",
+      "url": "噜噜视频_小果插件_v1.0.5.zip"
+    },
+    {
+      "id": "mrds",
+      "name": "每日大赛",
+      "version": "1.0.0",
+      "url": "每日大赛_小果插件_v1.0.0.zip"
+    },
+    {
+      "id": "kkav",
+      "name": "看看AV",
+      "version": "1.0.6",
+      "url": "看看AV_小果插件_v1.0.6.zip"
+    },
+    {
+      "id": "miquan",
+      "name": "秘圈",
+      "version": "1.0.0",
+      "url": "秘圈_小果插件_v1.0.0.zip"
+    },
+    {
+      "id": "laopao",
+      "name": "老炮",
+      "version": "1.0.0",
+      "url": "老炮_小果插件_v1.0.0.zip"
+    },
+    {
+      "id": "caijiheji",
+      "name": "采集站合集",
+      "version": "1.0.5",
+      "url": "采集站合集_小果插件_v1.0.5.zip"
+    },
+    {
+      "id": "xiangnaier",
+      "name": "香奶儿",
+      "version": "1.0.0",
+      "url": "香奶儿_小果插件_v1.0.0.zip"
+    },
+    {
+      "id": "gaokao",
+      "name": "高考模拟",
+      "version": "1.0.1",
+      "url": "高考模拟_小果插件_v1.0.1.zip"
+    },
+    {
+      "id": "hgai",
+      "name": "黄瓜AI",
+      "version": "1.0.0",
+      "url": "黄瓜AI_小果插件_v1.0.0.zip"
+    },
+    {
+      "id": "heiliaozy",
+      "name": "黑料资源站",
+      "version": "1.0.2",
+      "url": "黑料资源站_小果插件_v1.0.2.zip"
+    }
+  ]
+}
