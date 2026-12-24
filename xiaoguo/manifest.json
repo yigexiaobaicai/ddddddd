@@ -252,6 +252,18 @@
       "name": "尤物百科",
       "version": "1.0.0",
       "url": "尤物百科_小果插件_v1.0.0.zip"
+    },
+    {
+      "id": "ai2048drama",
+      "name": "2048AI短剧",
+      "version": "1.0.0",
+      "url": "2048AI短剧_小果插件_v1.0.0.zip"
+    },
+    {
+      "id": "lvmao",
+      "name": "Lvmao影院",
+      "version": "1.0.3",
+      "url": "Lvmao影院_小果插件_v1.0.3.zip"
     }
   ]
 }
