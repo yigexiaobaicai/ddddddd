@@ -1,4 +1,11 @@
-// 每日大赛 — HGhub 插件（HPP protocol 1，单文件 ES 模块）
+// 每日大赛 — HGhub 插件 v1.0.1（HPP protocol 1，单文件 ES 模块）
+// v1.0.1 修复「无法连接代理或目标服务器」：站点线路家族已由
+// achwsqdn/nasohdlnc 轮换到 vxrdtsfw/faulslfji，旧线路在真机
+// 直连连不上、发布页新家族旧正则又认不出来，自动换线失效。
+// 现内置新家族活线路（多家族分散排前）+ mrds66/mrds.com，
+// 发布页按「线路一/备用线路」锚文本通用抓取（换家族也能认），
+// 存档旧线路自动降到新线路之后；分类页并发加全局 4 并发上限、
+// 黑名单合并构建、分类第一页落盘缓存，单线等待缩到 5 秒。
 // 由小果每日大赛 v1.0.0（真机确认有图片能播放）转写：Typecho/Mirages 结构，
 // /category/{slug}/{p}/、/page/{p}/、/search/{kw}/{p}/、/archives/{id}/。
 // 详情 data-config 明文 JSON，video(H264)+video_h265 双编码 m3u8
@@ -27,21 +34,19 @@ const COVER_ENC_HOSTS = /(^|\.)(utukdp|biacea|ksfwni)\.cn$/i;
 export const meta = {
   id: "mrds",
   name: "每日大赛",
-  version: "1.0.0",
+  version: "1.0.1",
   protocol: 1,
   description: "每日大赛 · 最新+17 分类 · 搜索 · 国内线路优先+发布页自动换线 · 封面宿主解密 · H264/H265 双线路",
   kind: "source",
   mature: true,
   linkDomains: [
-    "ah.achwsqdn.cc",
-    "ah.nasohdlnc.cc",
-    "assist.nasohdlnc.cc",
-    "branch.nasohdlnc.cc",
+    "ah.vxrdtsfw.cc",
     "www.mrds66.com",
+    "mrds.com",
     "mrdsc3.com",
     "mrds114.com",
   ],
-  defaultHeaders: { "User-Agent": UA, Referer: "https://ah.achwsqdn.cc/" },
+  defaultHeaders: { "User-Agent": UA, Referer: "https://ah.vxrdtsfw.cc/" },
   timeouts: { read: 25, playback: 30 },
   settings: [
     {
@@ -58,16 +63,19 @@ export const meta = {
 };
 
 const DEFAULT_LINES = [
+  "https://ah.vxrdtsfw.cc",
+  "https://cabinet.faulslfji.cc",
+  "https://always.vxrdtsfw.cc",
+  "https://appeal.faulslfji.cc",
+  "https://www.mrds66.com",
+  "https://mrds.com",
   "https://ah.achwsqdn.cc",
   "https://ah.nasohdlnc.cc",
-  "https://assist.nasohdlnc.cc",
-  "https://branch.nasohdlnc.cc",
-  "https://www.mrds66.com",
 ];
 const PUBLISH = ["https://mrdsc3.com", "https://mrds114.com"];
 // 发布页/回家的路里认得的线路域名族（新族靠重定向学习，见 request）
 const LINE_FAMILIES =
-  "achwsqdn|nasohdlnc|qzpzfpesf|egpramzzx|napbtmmqm|zvpxyyql|xpygypdkd";
+  "vxrdtsfw|faulslfji|achwsqdn|nasohdlnc|qzpzfpesf|egpramzzx|napbtmmqm|zvpxyyql|xpygypdkd";
 
 const CATEGORIES = [
   ["latest", "最新"], ["mrds", "每日大赛"], ["ztds", "主题大赛"],
@@ -94,10 +102,10 @@ export default function (hg) {
       const saved = await hg.storage.get("lines");
       if (Array.isArray(saved)) {
         const clean = saved.filter(validLine);
-        if (clean.length) {
-          // 存档线路排前，内置线路补在后面兜底
-          lines = clean.concat(DEFAULT_LINES.filter((l) => clean.indexOf(l) < 0));
-        }
+        // 学到的新线路排前；存档里的旧内置线路不再抢排，
+        // 按新版内置顺序走（旧家族已轮换，排前只会白等）
+        const novel = clean.filter((l) => DEFAULT_LINES.indexOf(l) < 0);
+        lines = novel.concat(DEFAULT_LINES);
       }
     } catch (e) { /* 存储不可用时用内置线路 */ }
     const current = hg.endpoint && hg.endpoint.current;
@@ -119,7 +127,45 @@ export default function (hg) {
     return deadline - Date.now();
   }
 
+  // 分类页并发调用全部 18 个分类：全局最多 4 个请求在飞，
+  // 其余排队；排队超 12s 快速失败让用户点重试，
+  // 好过一窝蜂把连接拖垮报「无法连接代理或目标服务器」。
+  let fetchActive = 0;
+  const fetchQueue = [];
+  function acquireFetchSlot() {
+    if (fetchActive < 4) { fetchActive++; return Promise.resolve(); }
+    return new Promise((resolve, reject) => {
+      const waiter = { resolve, reject, timer: null };
+      waiter.timer = setTimeout(() => {
+        const i = fetchQueue.indexOf(waiter);
+        if (i > -1) fetchQueue.splice(i, 1);
+        const e = new Error("加载排队超时，请点重试");
+        e.code = "BUSY";
+        reject(e);
+      }, 12000);
+      fetchQueue.push(waiter);
+    });
+  }
+  function releaseFetchSlot() {
+    const waiter = fetchQueue.shift();
+    if (waiter) {
+      clearTimeout(waiter.timer);
+      waiter.resolve();
+    } else if (fetchActive > 0) {
+      fetchActive--;
+    }
+  }
+
   async function fetchText(url, ctx, timeoutMs, referer) {
+    await acquireFetchSlot();
+    try {
+      return await fetchTextInner(url, ctx, timeoutMs, referer);
+    } finally {
+      releaseFetchSlot();
+    }
+  }
+
+  async function fetchTextInner(url, ctx, timeoutMs, referer) {
     return hg.http.fetch({
       url,
       method: "GET",
@@ -130,7 +176,7 @@ export default function (hg) {
         Referer: referer || url,
       },
       responseType: "text",
-      timeoutMs: Math.max(2000, Math.min(9000, timeoutMs || 8000)),
+      timeoutMs: Math.max(2000, Math.min(6000, timeoutMs || 6000)),
       credentials: "omit",
       signal: ctx && ctx.signal,
     });
@@ -138,29 +184,35 @@ export default function (hg) {
 
   function extractLines(body) {
     const found = [];
+    const push = (u) => {
+      u = String(u || "").replace(/\/+$/, "");
+      // 发布页/线路选择页不是线路，别混进线路表
+      if (/^https:\/\/(mrdsc3\.com|mrds114\.com|www\.[a-z0-9-]+\.cc)$/.test(u)) return;
+      if (validLine(u) && found.indexOf(u) < 0) found.push(u);
+    };
+    // 发布页线路列表锚文本形如「线路一：army.<新家族>.cc」，
+    // 按锚文本通用抓取，家族再轮换也能认
+    const anchorRe = /href="(https:\/\/[a-z0-9-]+\.[a-z0-9-]+\.(?:cc|com))\/?"[^>]*>[^<]*线路/g;
+    let m;
+    while ((m = anchorRe.exec(body)) !== null) push(m[1]);
     const re = new RegExp(
       "https://[a-z0-9-]+\\.(" + LINE_FAMILIES + ")\\.cc|https://mrds[a-z0-9]*\\.(com|cc)",
       "g"
     );
-    let m;
-    while ((m = re.exec(body)) !== null) {
-      // 发布页/永久域名不是线路，别混进线路表
-      if (/^https:\/\/(mrdsc3\.com|mrds114\.com|mrds\.com)$/.test(m[0])) continue;
-      if (found.indexOf(m[0]) < 0) found.push(m[0]);
-    }
+    while ((m = re.exec(body)) !== null) push(m[0]);
     return found;
   }
 
   // 发布页抓新线路：回家的路 ybml.html（任一已知线路）+ 跳转页
   // mrdsc3.com/mrds114.com；跳转页指向线路选择页时再跟一跳解析。
   async function discoverLines(ctx, timeoutMs) {
-    const probes = DEFAULT_LINES.slice(0, 3).map((h) => h + "/ybml.html");
-    for (const p of PUBLISH) probes.push(p + "/");
+    const probes = PUBLISH.map((p) => p + "/");
+    for (const h of DEFAULT_LINES.slice(0, 2)) probes.push(h + "/ybml.html");
     const found = [];
     const secondHop = [];
     for (const url of probes) {
       try {
-        const res = await fetchText(url, ctx, timeoutMs || 6000, url);
+        const res = await fetchText(url, ctx, timeoutMs || 5000, url);
         if (!res.ok) continue;
         const body = String(res.data || "");
         for (const line of extractLines(body)) {
@@ -177,7 +229,7 @@ export default function (hg) {
     if (found.length < 2) {
       for (const url of secondHop.slice(0, 2)) {
         try {
-          const res = await fetchText(url + "/", ctx, timeoutMs || 6000, url + "/");
+          const res = await fetchText(url + "/", ctx, timeoutMs || 5000, url + "/");
           if (!res.ok) continue;
           for (const line of extractLines(String(res.data || ""))) {
             if (found.indexOf(line) < 0) found.push(line);
@@ -195,7 +247,7 @@ export default function (hg) {
   // 发布页抓新线路重试一轮。成功线路（含 302 学到的新线路）落盘排最前。
   async function request(path, validate, ctx, budgetMs) {
     const startedAt = Date.now();
-    const budget = budgetMs || 22000;
+    const budget = budgetMs || 18000;
     let lines = await readLines();
     let lastError = null;
     let sawRateLimit = false;
@@ -203,10 +255,10 @@ export default function (hg) {
     for (let round = 0; round < 2; round++) {
       for (const line of lines) {
         const remain = remainingMs(ctx, startedAt, budget);
-        if (remain < 2500) break;
+        if (remain < 2000) break;
         try {
           const res = await fetchText(
-            line + path, ctx, Math.min(8000, remain - 1000), line + "/"
+            line + path, ctx, Math.min(5000, remain - 500), line + "/"
           );
           if (res.status === 404 && path.indexOf("/archives/") === 0) {
             // 单条线路 404 不判死，换其它线路再试；全线 404 才报不存在
@@ -239,12 +291,15 @@ export default function (hg) {
           return { line: learned, body };
         } catch (e) {
           if (e && (e.code === "NOT_FOUND" || e.code === "CANCELLED")) throw e;
+          if (e && e.code === "BUSY") {
+            throw new hg.PluginError("NETWORK", "每日大赛加载忙，请点重试");
+          }
           lastError = e;
         }
       }
-      if (round === 0 && remainingMs(ctx, startedAt, budget) > 5000) {
+      if (round === 0 && remainingMs(ctx, startedAt, budget) > 6000) {
         try {
-          const fresh = await discoverLines(ctx, 6000);
+          const fresh = await discoverLines(ctx, 5000);
           const novel = fresh.filter((l) => lines.indexOf(l) < 0);
           if (!novel.length) break;
           lines = novel.concat(lines);
@@ -321,7 +376,13 @@ export default function (hg) {
 
   let denyMem = null; // { ids:Set, ts }
   let denyFailTs = 0;
+  let denyInflight = null;
   async function denylist(ctx) {
+    if (denyInflight) return denyInflight;
+    denyInflight = denylistBuild(ctx);
+    try { return await denyInflight; } finally { denyInflight = null; }
+  }
+  async function denylistBuild(ctx) {
     if (denyMem && Date.now() - denyMem.ts < 2 * 3600 * 1000) return denyMem.ids;
     try {
       const saved = await hg.storage.get("deny");
@@ -478,8 +539,34 @@ export default function (hg) {
     if (!cat) {
       throw new hg.PluginError("INVALID_ARGUMENT", "每日大赛没有分类 " + catId);
     }
-    const got = await listPage(categoryPath(cat.id, page), cat.label, ctx, false);
-    return { items: got.items, next: got.hasMore ? String(page + 1) : null };
+    if (page !== 1) {
+      const got = await listPage(categoryPath(cat.id, page), cat.label, ctx, false);
+      return { items: got.items, next: got.hasMore ? String(page + 1) : null };
+    }
+    // 分类第一页落盘缓存：10 分钟内直接返回，拉不到用旧的兜底
+    let saved = null;
+    try { saved = await hg.storage.get("catcache:" + cat.id); } catch (e) { /* 忽略 */ }
+    const usable = saved && Array.isArray(saved.items) && saved.items.length;
+    if (usable && Date.now() - (saved.t || 0) < 600000) {
+      return { items: saved.items, next: saved.next || null };
+    }
+    try {
+      const got = await listPage(categoryPath(cat.id, page), cat.label, ctx, false);
+      const result = { items: got.items, next: got.hasMore ? "2" : null };
+      if (result.items.length) {
+        try {
+          await hg.storage.set("catcache:" + cat.id,
+            { t: Date.now(), items: result.items, next: result.next },
+            { ttlSec: 1800 });
+        } catch (e) { /* 忽略 */ }
+      }
+      return result;
+    } catch (e) {
+      if (usable && !(e && e.code === "CANCELLED")) {
+        return { items: saved.items, next: saved.next || null };
+      }
+      throw e;
+    }
   }
 
   // ---------- 详情与播放 ----------
