@@ -246,6 +246,12 @@
       "name": "柚子短剧",
       "version": "1.0.0",
       "url": "youzi.js"
+    },
+    {
+      "id": "youwu",
+      "name": "尤物百科",
+      "version": "1.0.0",
+      "url": "youwu.js"
     }
   ]
 }
