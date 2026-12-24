@@ -1,3 +1,4 @@
+// SM涩漫 — HGhub 插件 v1.0.1（封面解密回调改到能力对象内，与笔盒等能装插件一致写法，修安装不上）
 // SM涩漫 — HGhub 插件 v1.0.0（HPP protocol 1，单文件 ES 模块）
 // 导入：插件中心→导入与订阅→直接选本文件 smman.js；看不到先查设置→内容范围选「完整」（mature）。
 // 由小果 SM涩漫 v1.0.0 转写：接口 /jbapi，数据 base64->反转->base64->JSON，
@@ -14,7 +15,7 @@ const UA =
 export const meta = {
   "id": "smman",
   "name": "SM涩漫",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "protocol": 1,
   "description": "SM涩漫 · 18 分类 · 搜索 · 自动换线 · 封面宿主解密 · 双线路 m3u8 · 详情更新日期",
   "kind": "source",
@@ -29,7 +30,8 @@ export const meta = {
   },
   "timeouts": {
     "read": 25,
-    "playback": 30
+    "playback": 30,
+    "transform": 10
   }
 };
 
@@ -709,6 +711,22 @@ export default function (hg) {
         return matchUrlOf(String(params.url || ""));
       },
     },
+    async transformResource(params) {
+      const data = params && params.data;
+      if (!data || params.kind !== "image" || params.name !== "smcover") {
+        return { data, contentType: params && params.contentType };
+      }
+      const key = "2019ysapp7527";
+      const out = new Uint8Array(data);
+      const n = Math.min(100, out.length);
+      for (let i = 0; i < n; i++) out[i] ^= key.charCodeAt(i % key.length);
+      let contentType = params.contentType || "image/jpeg";
+      if (out.length > 4 && out[0] === 0x47 && out[1] === 0x49 && out[2] === 0x46) contentType = "image/gif";
+      else if (out.length > 4 && out[0] === 0x89 && out[1] === 0x50) contentType = "image/png";
+      else if (out.length > 12 && out[0] === 0x52 && out[1] === 0x49) contentType = "image/webp";
+      else if (out.length > 2 && out[0] === 0xff && out[1] === 0xd8) contentType = "image/jpeg";
+      return { data: out, contentType };
+    },
     endpoints: {
       async list(params, ctx) {
         let lines = await readLines();
@@ -734,20 +752,3 @@ export default function (hg) {
   };
 }
 
-// 封面解密回调：cdnr2.bahfn.cn 图片前 100 字节与 "2019ysapp7527" 循环 XOR
-export async function transformResource(params) {
-  const data = params && params.data;
-  if (!data || params.kind !== "image" || params.name !== "smcover") {
-    return { data, contentType: params && params.contentType };
-  }
-  const key = "2019ysapp7527";
-  const out = new Uint8Array(data);
-  const n = Math.min(100, out.length);
-  for (let i = 0; i < n; i++) out[i] ^= key.charCodeAt(i % key.length);
-  let contentType = params.contentType || "image/jpeg";
-  if (out.length > 4 && out[0] === 0x47 && out[1] === 0x49 && out[2] === 0x46) contentType = "image/gif";
-  else if (out.length > 4 && out[0] === 0x89 && out[1] === 0x50) contentType = "image/png";
-  else if (out.length > 12 && out[0] === 0x52 && out[1] === 0x49) contentType = "image/webp";
-  else if (out.length > 2 && out[0] === 0xff && out[1] === 0xd8) contentType = "image/jpeg";
-  return { data: out, contentType };
-}
