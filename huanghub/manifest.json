@@ -252,6 +252,18 @@
       "name": "尤物百科",
       "version": "1.0.0",
       "url": "youwu.js"
+    },
+    {
+      "id": "ai2048drama",
+      "name": "2048AI短剧",
+      "version": "1.0.0",
+      "url": "ai2048drama.js"
+    },
+    {
+      "id": "lvmao",
+      "name": "Lvmao影院",
+      "version": "1.0.0",
+      "url": "lvmao.js"
     }
   ]
 }
