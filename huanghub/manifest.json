@@ -264,6 +264,12 @@
       "name": "Lvmao影院",
       "version": "1.0.0",
       "url": "lvmao.js"
+    },
+    {
+      "id": "cgqjt",
+      "name": "吃瓜全家桶",
+      "version": "1.0.0",
+      "url": "cgqjt.js"
     }
   ]
 }
