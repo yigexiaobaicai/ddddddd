@@ -1,6 +1,5 @@
 {
   "format": 1,
-  "name": "小白小果插件合集",
   "modules": [
     {
       "id": "51cg",
@@ -11,13 +10,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-51cg",
       "sha256": {
         "manifest.json": "5e2df9d072ec7bee6ecb081159f190eda27818730e730d6d5f338f8b848adeec",
         "main.js": "fe0a0e78aecc9451dc98b8b1e042b56eeb7f5ad94c63f6f707ac0ceba4847eca"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-51cg"
     },
     {
       "id": "51qqqq",
@@ -28,13 +27,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-51qqqq",
       "sha256": {
         "manifest.json": "cf5995929cf26b29ea5d2f9eeedb8c24827e1dc039581c97238c872faa7751ec",
         "main.js": "6f170ba57decdd07dbe971b7a0ccf296a1afa55d7c6130ff8a6b32532f14fbd9"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-51qqqq"
     },
     {
       "id": "5gtt",
@@ -45,13 +44,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-5gtt",
       "sha256": {
         "manifest.json": "6436dbdb68a538ef2e6eea49149c000085428c5a50ca3e5c9695ae2554e65385",
         "main.js": "0011f3f864b323e87b251c10c99813a1628fd2f314fa45b6ac0fde26fb58ca95"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-5gtt"
     },
     {
       "id": "jp618",
@@ -62,13 +61,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-jp618",
       "sha256": {
         "manifest.json": "b9a9c2932f8e0742fcf79443a400d3642fa4202f73e4503fdcf4ebd3038e42df",
         "main.js": "fa68894a52ed5b2e23a011dc2052209f8485290fe5f604e8664a3c337bdf4eca"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-jp618"
     },
     {
       "id": "91jq",
@@ -79,13 +78,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-91jq",
       "sha256": {
         "manifest.json": "db15912f0870ff3aec609fb1ac5d9508c36888707d5466819db6b6fbd7e9fe9b",
         "main.js": "ae64c8e9edc2a066d741e06738e4eb17f7356a37685a24043d3893b9239d871d"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-91jq"
     },
     {
       "id": "91baoliao",
@@ -96,13 +95,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-91baoliao",
       "sha256": {
         "manifest.json": "f28c8d419782b4ae030f8c5dd7794fefabe3ceeea6e5ae06cf8cc7ad02936c91",
         "main.js": "460839f1ffb7ec6ebb2d8228b64125edd8f18f5161f399baaa35581f57ec7eb1"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-91baoliao"
     },
     {
       "id": "992kp",
@@ -113,13 +112,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-992kp",
       "sha256": {
         "manifest.json": "acd7aa0bc398b3b01612b3a5d2d2c0b2be0ecbf94cc42a6413147f3e7022ccd0",
         "main.js": "c86245ac3bb45349a54b5736d0158bdacd488b4b022192ffa5448b5d2cb13a37"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-992kp"
     },
     {
       "id": "av6k",
@@ -130,13 +129,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-av6k",
       "sha256": {
         "manifest.json": "ece86868b660aca312aba17f3d7f5a8a1a550bacc737f0c91f93234b03976535",
         "main.js": "9518ff4976843ec91cf4ccb25d0b6aaf9edf35be5747e0074b42ea0c6fa5335a"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-av6k"
     },
     {
       "id": "getav",
@@ -147,13 +146,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-getav",
       "sha256": {
         "manifest.json": "f84ccd62ce466e74302e909e6a22473d3d134d27b89a843e8665a94f1a181f25",
         "main.js": "188deab4ce21e7cff021a12305bb1d4b170b008299fb055f577ed5650556a9b8"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-getav"
     },
     {
       "id": "misszh",
@@ -164,13 +163,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-misszh",
       "sha256": {
         "manifest.json": "cc54c0b349feb191f0156db8f6433c2f900dcb70cff414390393892f093e14e1",
         "main.js": "9fcac11023d50cb5d32278c948379b189ce48eab6c6a4c3670cab6a7355adc68"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-misszh"
     },
     {
       "id": "smman",
@@ -181,13 +180,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-smman",
       "sha256": {
         "manifest.json": "b32e0825bc48d79889612a02f41baa04bc7274cb61cce967ab5b93b0db4b91be",
         "main.js": "ea8c0a2f904aa6fb52028f7a020c111dcd543739c58c24319cb9e61abc10e8d2"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-smman"
     },
     {
       "id": "xsav",
@@ -198,13 +197,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-xsav",
       "sha256": {
         "manifest.json": "bfa766ef2557e24ae9c2f29168f536715c2b6c1c93a15fb61517c5f8aaf17a80",
         "main.js": "db8ffb21869c812e4386a18759f0baa9cd137be0a2520411bab14bc8909fb789"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-xsav"
     },
     {
       "id": "zhuboshipin",
@@ -215,13 +214,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-zhuboshipin",
       "sha256": {
         "manifest.json": "a357ed3c7091d0c5d1a59c3e8a68b1925eca78c269f69ca854e1d1ec6a20a754",
         "main.js": "cc0859108b65b26b560d307004c159f73fd05afc9708ed3fb208ae66641fff70"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-zhuboshipin"
     },
     {
       "id": "hlcgw",
@@ -232,13 +231,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-hlcgw",
       "sha256": {
         "manifest.json": "687ba8b8749dc95d2642ebcc4b873032d89adaebb692594c64ba4ac8dcd9aacf",
         "main.js": "d07b8b3ee01e236aea9e4e63458b30057525f2d3a616a180bc08c70e573cb3b8"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-hlcgw"
     },
     {
       "id": "wuse",
@@ -249,13 +248,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-wuse",
       "sha256": {
         "manifest.json": "6594d67814ae9e742ecf6429db90251273239919752d5ecb0c7e7d339f8ed230",
         "main.js": "fc6f2bd273006bc73009f0ba125a40a818bb9e87399d658f677b7864d31dbb47"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-wuse"
     },
     {
       "id": "lulu",
@@ -266,13 +265,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-lulu",
       "sha256": {
         "manifest.json": "01bc67315cdbf8746b61100da8927b6bf18e87c8d664708901c70f8917b827ce",
         "main.js": "33fbe4d7f28b41310103f2f65b060e380390ac0c2b489dc00593f27e3472c351"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-lulu"
     },
     {
       "id": "mrds",
@@ -283,13 +282,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-mrds",
       "sha256": {
         "manifest.json": "2d72ef129b165f9f7d66a4c691ea9be4ba266dd01a5d3b0587159e246acaf3ec",
         "main.js": "67ab0e9b1043f9686b18bbab6572ed430f5aee07e7b7fb7e62fb080200e6c0b1"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-mrds"
     },
     {
       "id": "kkav",
@@ -300,13 +299,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-kkav",
       "sha256": {
         "manifest.json": "32381b70677cd5ebd663273ce0d36c93b36ecfe52c2615ef9f73eaf2cb89fef4",
         "main.js": "fc2233503d12bb7818e56b015f64c6c377534cafe2303a08046f3d4fb5131303"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-kkav"
     },
     {
       "id": "miquan",
@@ -317,13 +316,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-miquan",
       "sha256": {
         "manifest.json": "3da5bb917c01b5a169be96ffed21bc3cdedcece2c0a543fbd48b580cbcc52e81",
         "main.js": "47257afb3173480837a5471f8ea0fa67840ff8ae3adb5f4c352b229226fc11db"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-miquan"
     },
     {
       "id": "laopao",
@@ -334,13 +333,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-laopao",
       "sha256": {
         "manifest.json": "f02e6a7f4aa72dbf7dfd6109b3443ea4716cba8e2199e795f4716f377a695eaf",
         "main.js": "71bfec9b08fddd8b359f0ab64048015bd382639917c3accea3086eae0f70d896"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-laopao"
     },
     {
       "id": "caijiheji",
@@ -351,13 +350,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-caijiheji",
       "sha256": {
         "manifest.json": "d0ab56e38efab47b8688af8543c9b0c30455e9dbbe5dfc8fa1485392a08badd7",
         "main.js": "c601e60739b1785f5e02d8551be9b2673a53ee6a2e134fecea76921e348c19d4"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-caijiheji"
     },
     {
       "id": "xiangnaier",
@@ -368,13 +367,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-xiangnaier",
       "sha256": {
         "manifest.json": "665cbaef87f31912e7f2aec2055fce323d84fdc55dbeebeec0cb2f09951e415e",
         "main.js": "b72db045162cef45647d825ab5086d1c07734666612222297f07f6aa0e4d3712"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-xiangnaier"
     },
     {
       "id": "gaokao",
@@ -385,13 +384,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-gaokao",
       "sha256": {
         "manifest.json": "be5f499ea297e78d17a9c8f51483e284c2ece960367408be0b6fe077f9143f13",
         "main.js": "a31fd6fb388da148a7d8f4d554e873d64b674a0337c836817c78717174f92ac3"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-gaokao"
     },
     {
       "id": "hgai",
@@ -402,13 +401,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-hgai",
       "sha256": {
         "manifest.json": "a0e303e7d4022716d5a6ef041646251ed680c9b61407d2e8bff0fed451e3efcb",
         "main.js": "cb5e2ff33fd19895175ad7ac591c073e0c15bec307a4a4f9d78b317633268cc4"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-hgai"
     },
     {
       "id": "heiliaozy",
@@ -419,13 +418,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-heiliaozy",
       "sha256": {
         "manifest.json": "912429c4d51629dcba427744ca5b14cebede2d69acbf17514423787c61a9948c",
         "main.js": "0c6eb3768503a548fe917191614b98ae5ea799c1acd10fa622db79bdccb7249c"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-heiliaozy"
     },
     {
       "id": "djjh",
@@ -436,13 +435,13 @@
       "adult": false,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-djjh",
       "sha256": {
         "manifest.json": "ab590410b5540d56f4d584ee0900b10a1f97f58ccc88c3f033701fcb482c9eb0",
         "main.js": "6ae2cf7603997921e4d93b6a23e9d6fd55d948167bc991d5c88e204995ec3273"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-djjh"
     },
     {
       "id": "getavco",
@@ -453,13 +452,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-getavco",
       "sha256": {
         "manifest.json": "3827f7661c519f6446bc2a868c433467a8212a7f657848aba863188073378d4b",
         "main.js": "f0e5c57e825e6ba0904825059da91f3c22720bf48247629da2e91cc712f02ef8"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-getavco"
     },
     {
       "id": "beabox",
@@ -470,13 +469,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-beabox",
       "sha256": {
         "manifest.json": "af33cb0d2251af3b805c7464ab516b772f1ba5fec16c3310e23b973d5dc2884c",
         "main.js": "5d5173730ee52978ed0fc45cef69aa1822bd73f79d9c039ba716ee25a29d76ff"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-beabox"
     },
     {
       "id": "niuniu",
@@ -487,13 +486,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-niuniu",
       "sha256": {
         "manifest.json": "856e28e26a1941b56c22d00eb6949885ac97a7f3c8eaeb2cb1a5ba783c94b70b",
         "main.js": "fe96d2c8f9b49a254eac464db200382476441b4e64076b512cfc38f6f4043359"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-niuniu"
     },
     {
       "id": "guazi",
@@ -504,13 +503,13 @@
       "adult": false,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-guazi",
       "sha256": {
         "manifest.json": "4d7e0d292ffeaca16e7075248053ea2a0472cfe4eb4b235890150125379c807d",
         "main.js": "aaf21f6b65b5861260bd47bfcc3a8ff92699052d043d22607cc2e75deedf535f"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-guazi"
     },
     {
       "id": "hsckpw",
@@ -521,13 +520,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-hsckpw",
       "sha256": {
         "manifest.json": "83c76a3b87125c89a8e4352d9cd32979984f464c32da7f6ac4e2574c0fc83c69",
         "main.js": "cc1dc380559159269e749760fe232c2b8bca569ec4a932d978291c06c3afce85"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-hsckpw"
     },
     {
       "id": "hsckzy",
@@ -538,13 +537,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-hsckzy",
       "sha256": {
         "manifest.json": "2db9e583f5e48b9da6d1960160c66271d09479a179ce9c6f9cfa4d08ef795222",
         "main.js": "f012e81f2317b4aaf8b2daba8e7706b304e2f4592f390a2273f50f859d52f25e"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-hsckzy"
     },
     {
       "id": "jipinvip",
@@ -555,13 +554,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-jipinvip",
       "sha256": {
         "manifest.json": "9a1b2653d38ec5a1083d1181e4ad8f548bdfc6094dde2699cf9941f375162608",
         "main.js": "b4edc9a212bfcfbac291a22143e9c6a5b2b63b98cdb68fc93fbe924a5ee8a936"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-jipinvip"
     },
     {
       "id": "jp98",
@@ -572,13 +571,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-jp98",
       "sha256": {
         "manifest.json": "491116edc3c38387dc8621f380db41e081b6b52bffefd397d633a0dafb34e740",
         "main.js": "0a3e51539f8146ab8b859e710fdd40e97ec34ced91bf7bb4e1689a125f3bc9a5"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-jp98"
     },
     {
       "id": "youzi",
@@ -589,13 +588,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-youzi",
       "sha256": {
         "manifest.json": "4f3edae4ced68ced4c48bb8b1f53c6ac6dd7577789f2cfa11cd141b4ef296d01",
         "main.js": "c88eab4f7f9c223b9f2f291f9fe7496de0c810728cb965f2073fb5aa0f5287e1"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-youzi"
     },
     {
       "id": "guochanheiliao",
@@ -606,13 +605,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-guochanheiliao",
       "sha256": {
         "manifest.json": "7ad68e02e4013189b3c7c3a1319d06e3ac82987ec37d75fa5a09e38db2faaae7",
         "main.js": "c0302636d9fad224f6f9d7975689334a507c29693b4416d2b4c1e5fc3fd60b6d"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-guochanheiliao"
     },
     {
       "id": "4hu",
@@ -623,13 +622,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-4hu",
       "sha256": {
         "manifest.json": "1d49f3042c4f680310521ee697dfe2043cbf02050b9e6863592518a46c879af2",
         "main.js": "0595f6d69a3e60731f10ce10106d7a92972123edd41cef8b95712f85d41f29dd"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-4hu"
     },
     {
       "id": "sex8zy",
@@ -640,13 +639,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-sex8zy",
       "sha256": {
         "manifest.json": "686aaf22ef1bfb9843c1bd60111002bfc833ee9751eb00ea1bc4a43e51c0491c",
         "main.js": "a608dba557f048b1c7ddf1d90f6f73c023d8acd381c14a900550a0050da5f04b"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-sex8zy"
     },
     {
       "id": "xyezy",
@@ -657,13 +656,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-xyezy",
       "sha256": {
         "manifest.json": "a0dde7f6e0fa476ba0df2d49d31ca484ebacfc942aa564b07dcae53ae47b6e1c",
         "main.js": "aa0bb68cea05840e270720ca9312aceeb192c7676e36ca399a88264b84e26dd5"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-xyezy"
     },
     {
       "id": "aosikazy",
@@ -674,13 +673,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-aosikazy",
       "sha256": {
         "manifest.json": "2847a5992d7c31cfb6089285642401adb1346d71e7950c018e81503afff9f1f6",
         "main.js": "f22228e8ef2157965495785054ae0f215eb024f83a934977e835727899b548c5"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-aosikazy"
     },
     {
       "id": "youwu",
@@ -691,13 +690,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-youwu",
       "sha256": {
         "manifest.json": "1ac70dfaf6ce79a81e2a7be33c989660688cabdaa2914a3b5988004adb239a50",
         "main.js": "bbb4933ad5d96b5cb1daca57d325f7c5ab351d4e6b68c7a77706211693464e6c"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-youwu"
     },
     {
       "id": "ai2048drama",
@@ -708,13 +707,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-ai2048drama",
       "sha256": {
         "manifest.json": "1b19a3117be4a43828d79e507a644d8e6ac15b86e1754b397fb227fecf4af3bb",
         "main.js": "cc0cc8c5fc370fa0f2494fed3377d2fb731d28ed76c602483fbb514c2d79fe56"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-ai2048drama"
     },
     {
       "id": "lvmao",
@@ -725,13 +724,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-lvmao",
       "sha256": {
         "manifest.json": "a8ef8f05a60187c750fac0606b9e153310eb7d9c40481fd7332245bb92f98fe7",
         "main.js": "c45df1a1866e5cbbbfd8f17dfe3922544313fdb2e81745d71327cc176897b9be"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-lvmao"
     },
     {
       "id": "tangxin",
@@ -742,13 +741,13 @@
       "adult": true,
       "repo": "yigexiaobaicai/ddddddd",
       "tag": "v1.0.2",
-      "path": "xg-tangxin",
       "sha256": {
         "manifest.json": "384159c974d87b0e702edbb5192eb4c9236e806d768847a87b794b4e11c80731",
         "main.js": "db76b5c4fa363d5f870cdb341ddd41dc43aed6ec14d94628c75399edfaa6b3ef"
       },
+      "category": "video",
       "kind": "video",
-      "category": "video"
+      "path": "xg-tangxin"
     }
   ]
 }
