@@ -1,0 +1,22 @@
+{
+  "id": "hsckpw",
+  "name": "黄色仓库 (hsck.pw)",
+  "version": "1.0.0",
+  "api": 1,
+  "runtime": "js",
+  "adult": true,
+  "capabilities": ["search"],
+  "description": "黄色仓库前端站 (hsck.pw) 原生插件，基于 MacCMS V10 stui 模板解析首页、分类、搜索、详情与 DPlayer WebView 播放。",
+  "aliases": ["hsck", "hsck.pw", "黄色仓库", "hsckpw"],
+  "baseUrl": "https://hsck.pw",
+  "allowEmptyCatalog": true,
+  "noHostRotation": true,
+  "hosts": [
+    "hsck.pw",
+    "www.hsck.pw",
+    "*.hsck.pw",
+    "23.225.11.173",
+    "hsck.net",
+    "hsck.us"
+  ]
+}

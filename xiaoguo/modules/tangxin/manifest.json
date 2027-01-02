@@ -1,0 +1,26 @@
+{
+  "adult": true,
+  "aliases": [
+    "tangxinvlog.app",
+    "tangxin01.xyz"
+  ],
+  "allowEmptyCatalog": true,
+  "api": 1,
+  "baseUrl": "https://tangxinvlog.app",
+  "capabilities": [
+    "search"
+  ],
+  "description": "糖心Vlog · 精选与标签分类分页浏览、在线搜索（成人内容）",
+  "hosts": [
+    "tangxinvlog.app",
+    "*.tangxinvlog.app",
+    "tangxin01.xyz",
+    "*.tangxin01.xyz",
+    "t.5gcdn.xyz",
+    "*.5gcdn.xyz"
+  ],
+  "id": "tangxin",
+  "name": "糖心Vlog",
+  "runtime": "js",
+  "version": "1.0.3"
+}

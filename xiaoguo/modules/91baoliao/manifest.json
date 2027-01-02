@@ -1,0 +1,60 @@
+{
+  "adult": true,
+  "aliases": [
+    "always.ywqvrnss.cc",
+    "adult.ywqvrnss.cc"
+  ],
+  "allowEmptyCatalog": true,
+  "api": 2,
+  "baseUrl": "https://always.ywqvrnss.cc",
+  "capabilities": [
+    "search",
+    "cover",
+    "coverDecrypt"
+  ],
+  "description": "吃瓜图文视频 · 15 分类 · 搜索 · 发布页自动换线 · 接口2封面解密 · v1.3.0",
+  "hosts": [
+    "*.biacea.cn",
+    "*.cloudfront.net",
+    "*.cvcmneja.cc",
+    "*.dilistir.cc",
+    "*.jqlbqbbc.cc",
+    "*.oolrvd.cn",
+    "*.orwebn.cn",
+    "*.phpioerr.cc",
+    "*.udhhzr.cn",
+    "*.yixuiyyj.cc",
+    "*.ywqvrnss.cc",
+    "91baol29.com",
+    "biacea.cn",
+    "cloudfront.net",
+    "cvcmneja.cc",
+    "d1jqf9ad9zibb5.cloudfront.net",
+    "d3hw80p8c34pat.cloudfront.net",
+    "dilistir.cc",
+    "jqlbqbbc.cc",
+    "jybl26.com",
+    "oolrvd.cn",
+    "orwebn.cn",
+    "phpioerr.cc",
+    "pic.biacea.cn",
+    "pic.hdhwqx.cn",
+    "udhhzr.cn",
+    "yixuiyyj.cc",
+    "ywqvrnss.cc"
+  ],
+  "id": "91baoliao",
+  "name": "91爆料·吃瓜",
+  "noHostRotation": true,
+  "runtime": "js",
+  "version": "1.3.0",
+  "coverAspect": "landscape",
+  "coverAlign": "right",
+  "hostSuffixes": [
+    ".ywqvrnss.cc",
+    ".biacea.cn",
+    ".cloudfront.net",
+    ".dilistir.cc",
+    ".orwebn.cn"
+  ]
+}

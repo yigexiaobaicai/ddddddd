@@ -1,0 +1,29 @@
+{
+  "id": "jp98",
+  "name": "精品98",
+  "version": "1.0.1",
+  "description": "精品98 MacCMS V10 视频采集插件 · 动态分类发现 · JSON/XML 自动回退 · 域名迁移自动重写 · .m3u8 优选与解析兜底",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "jp98.vip",
+    "*.jp98.vip",
+    "jp998.vip",
+    "*.jp998.vip",
+    "98jpm3u8.vip",
+    "*.98jpm3u8.vip",
+    "jp98jpg4.bar",
+    "*.jp98jpg4.bar"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "aliases": [
+    "jp98.vip",
+    "www.jp98.vip"
+  ],
+  "baseUrl": "https://jp98.vip",
+  "allowEmptyCatalog": true,
+  "noHostRotation": true
+}

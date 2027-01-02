@@ -1,0 +1,46 @@
+{
+  "id": "heiliaozy",
+  "name": "黑料资源站",
+  "version": "1.0.2",
+  "description": "黑料资源站 MacCMS V10 / SeaCMS 采集 · 17 视频分类（已排除小说 20–26）· JSON/XML 多接口自动回退 · .m3u8 优选与解析兜底",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "heiliaozyapi.com",
+    "*.heiliaozyapi.com",
+    "heiliaozy.cc",
+    "*.heiliaozy.cc",
+    "heiliaozy.com",
+    "*.heiliaozy.com",
+    "heiliaozy.vip",
+    "*.heiliaozy.vip",
+    "heiliaozy.live",
+    "*.heiliaozy.live",
+    "heiliaozy.top",
+    "*.heiliaozy.top",
+    "www.heiliaozyjx.com",
+    "heiliaozyjx.com",
+    "*.heiliaozyjx.com",
+    "heiliaozyimg.com",
+    "*.heiliaozyimg.com",
+    "jkuntupiaxxzz.com",
+    "*.jkuntupiaxxzz.com",
+    "qugt.com",
+    "*.qugt.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "aliases": [
+    "heiliaozyapi.com",
+    "heiliaozy.cc",
+    "heiliaozy.com",
+    "heiliaozy.vip",
+    "heiliaozy.live",
+    "heiliaozy.top"
+  ],
+  "baseUrl": "https://heiliaozyapi.com",
+  "allowEmptyCatalog": true,
+  "noHostRotation": true
+}

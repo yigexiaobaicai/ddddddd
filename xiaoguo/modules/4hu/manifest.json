@@ -1,0 +1,62 @@
+{
+  "id": "4hu",
+  "name": "四虎",
+  "version": "1.0.0",
+  "description": "四虎影视站源：国产、视频、电影与女优分类浏览、加密关键词搜索与多线路在线播放（AES-256-CBC 静态 JSON 接口，接口版本1）",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "capabilities": [
+    "search"
+  ],
+  "baseUrl": "https://dy9h62.com/home/",
+  "browserFingerprint": true,
+  "hosts": [
+    "dy9h62.com",
+    "*.dy9h62.com",
+    "4hu.tv",
+    "*.4hu.tv",
+    "portal.instruno.com",
+    "*.instruno.com",
+    "pppp.642p.com",
+    "*.642p.com",
+    "tdmt9rb9o7z0euxd.ybfzsb.com",
+    "*.ybfzsb.com",
+    "m3u8.73cdn.com",
+    "*.73cdn.com",
+    "m3u8.74cdn.com",
+    "*.74cdn.com",
+    "m3u8.41cdn.com",
+    "*.41cdn.com",
+    "m3u8.44cdn.com",
+    "*.44cdn.com",
+    "m3u8.46cdn.com",
+    "*.46cdn.com",
+    "m3u8.47cdn.com",
+    "*.47cdn.com",
+    "m3u8.48cdn.com",
+    "*.48cdn.com",
+    "m3u8.34cdn.com",
+    "*.34cdn.com"
+  ],
+  "aliases": [
+    "dy9h62.com",
+    "www.4hu.tv",
+    "portal.instruno.com"
+  ],
+  "hostSuffixes": [
+    ".dy9h62.com",
+    ".4hu.tv",
+    ".instruno.com",
+    ".642p.com",
+    ".ybfzsb.com",
+    ".73cdn.com",
+    ".74cdn.com",
+    ".41cdn.com",
+    ".44cdn.com",
+    ".46cdn.com",
+    ".47cdn.com",
+    ".48cdn.com",
+    ".34cdn.com"
+  ]
+}

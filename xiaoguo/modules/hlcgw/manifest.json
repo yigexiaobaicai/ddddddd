@@ -1,0 +1,30 @@
+{
+  "id": "hlcgw",
+  "name": "吃瓜爆料网",
+  "version": "2.1.0",
+  "description": "吃瓜图文视频 · 13 分类 · 搜索 · 自动换线 · 接口2封面解密 · v2.1.0",
+  "runtime": "js",
+  "api": 2,
+  "adult": true,
+  "hosts": [
+    "*.ycwfweyd.cc", "ycwfweyd.cc",
+    "*.aguvpygm.cc", "aguvpygm.cc",
+    "*.vdpjixeb.cc", "vdpjixeb.cc",
+    "hlcgw.net", "hlcgw.com",
+    "pic.biacea.cn", "*.biacea.cn", "biacea.cn",
+    "*.eisees.com", "eisees.com",
+    "*.orwebn.cn", "orwebn.cn",
+    "*.mkimfs.cn", "mkimfs.cn",
+    "*.cloudfront.net", "cloudfront.net",
+    "*.oolrvd.cn", "oolrvd.cn",
+    "*.udhhzr.cn", "udhhzr.cn"
+  ],
+  "capabilities": ["search", "cover", "coverDecrypt"],
+  "aliases": ["abandon.ycwfweyd.cc", "active.ycwfweyd.cc"],
+  "baseUrl": "https://abandon.ycwfweyd.cc",
+  "allowEmptyCatalog": true,
+  "noHostRotation": true,
+  "coverAspect": "landscape",
+  "coverAlign": "right",
+  "hostSuffixes": [".ycwfweyd.cc", ".biacea.cn", ".cloudfront.net", ".orwebn.cn", ".eisees.com"]
+}

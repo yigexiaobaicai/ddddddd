@@ -1,0 +1,53 @@
+{
+  "adult": true,
+  "aliases": [
+    "hgai8.cc",
+    "hgai8.cyou"
+  ],
+  "allowEmptyCatalog": true,
+  "api": 1,
+  "baseUrl": "https://e6fc5.hgai8.cyou",
+  "capabilities": [
+    "search"
+  ],
+  "description": "黄瓜AI短剧 · 34 分类 · 搜索 · 多线路自动换线 · 封面 jpg 直链 · m3u8 明文多集 · 详情更新日期 · v1.0.0",
+  "hosts": [
+    "hgai8.cc",
+    "*.hgai8.cc",
+    "hgai8.cyou",
+    "*.hgai8.cyou",
+    "155p261111.com",
+    "*.155p261111.com",
+    "jp1009.vip",
+    "*.jp1009.vip",
+    "jp98jpg5.bar",
+    "*.jp98jpg5.bar",
+    "jipinvipimage.com",
+    "*.jipinvipimage.com",
+    "xbp261216.top",
+    "*.xbp261216.top",
+    "lfwyxiwxwx.com",
+    "*.lfwyxiwxwx.com",
+    "qmjpg20.xyz",
+    "*.qmjpg20.xyz",
+    "98jpg1.vip",
+    "*.98jpg1.vip",
+    "v155p.com",
+    "*.v155p.com",
+    "98jpm3u8.vip",
+    "*.98jpm3u8.vip",
+    "jipinvipplay.com",
+    "*.jipinvipplay.com",
+    "xbv2026.com",
+    "*.xbv2026.com",
+    "98cdn.vip",
+    "*.98cdn.vip"
+  ],
+  "id": "hgai",
+  "name": "黄瓜AI",
+  "noHostRotation": true,
+  "runtime": "js",
+  "version": "1.0.0",
+  "coverAspect": "landscape",
+  "coverAlign": "right"
+}
