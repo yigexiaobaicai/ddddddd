@@ -1,0 +1,46 @@
+{
+  "adult": true,
+  "aliases": [
+    "25upny.com",
+    "49rgae.com",
+    "kkav.com"
+  ],
+  "allowEmptyCatalog": true,
+  "api": 1,
+  "baseUrl": "https://www.25upny.com",
+  "capabilities": [
+    "search"
+  ],
+  "description": "看看AV · 15 分类 · 搜索 · 跳转页抓新域名自动换线 · 封面 jpg 直链 · m3u8 双线路+MP4 · 详情显示更新日期 · v1.0.7",
+  "hosts": [
+    "25upny.com",
+    "*.25upny.com",
+    "49rgae.com",
+    "*.49rgae.com",
+    "kkav.com",
+    "*.kkav.com",
+    "bbyy33.com",
+    "*.bbyy33.com",
+    "25uwds.com",
+    "*.25uwds.com",
+    "aisheji8.com",
+    "*.aisheji8.com",
+    "gszy12348.com",
+    "*.gszy12348.com",
+    "qhkjapp.com",
+    "*.qhkjapp.com",
+    "xinghun1.com",
+    "*.xinghun1.com",
+    "owukm.com",
+    "*.owukm.com",
+    "mm7878.com",
+    "*.mm7878.com"
+  ],
+  "id": "kkav",
+  "name": "看看AV",
+  "noHostRotation": true,
+  "runtime": "js",
+  "version": "1.0.7",
+  "coverAspect": "landscape",
+  "coverAlign": "right"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "xyezy",
+  "name": "星夜资源站",
+  "version": "1.0.0",
+  "description": "星夜资源站 MacCMS V10 采集 · 28 视频分类（已排除小说/漫画）· JSON/XML 多域名自动回退 · .m3u8 优选与解析兜底",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "xyezy.com",
+    "*.xyezy.com",
+    "www.xyezy.com",
+    "xyezy0.com",
+    "xyezy1.com",
+    "xyezy2.com",
+    "xyezy3.com",
+    "iuqwkjawkdq.com",
+    "*.iuqwkjawkdq.com",
+    "kumjnmajn.com",
+    "*.kumjnmajn.com",
+    "xyzybfq.com",
+    "*.xyzybfq.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "aliases": [
+    "xyezy.com",
+    "www.xyezy.com",
+    "xyezy0.com",
+    "xyezy1.com",
+    "xyezy2.com",
+    "xyezy3.com"
+  ],
+  "baseUrl": "https://xyezy.com",
+  "allowEmptyCatalog": true,
+  "noHostRotation": true
+}

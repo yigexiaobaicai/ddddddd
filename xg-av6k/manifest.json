@@ -1,0 +1,25 @@
+{
+  "adult": true,
+  "aliases": ["av6k.me", "av6k.app"],
+  "allowEmptyCatalog": true,
+  "api": 1,
+  "baseUrl": "https://av6k.me",
+  "capabilities": ["search"],
+  "description": "AV6K成人网 · 9 分类 · 搜索 · 双线路+发布页抓新域名 · 封面 jpg 直链 · m3u8 明文 · 详情更新日期 · v1.0.0",
+  "hosts": [
+    "av6k.me", "*.av6k.me",
+    "av6k501.store", "*.av6k501.store",
+    "av6k.app", "*.av6k.app",
+    "av6k.xyz", "*.av6k.xyz",
+    "av6ker.xyz", "*.av6ker.xyz",
+    "github.io", "*.github.io",
+    "cdn2020.com", "*.cdn2020.com"
+  ],
+  "id": "av6k",
+  "name": "AV6K",
+  "noHostRotation": true,
+  "runtime": "js",
+  "version": "1.0.0",
+  "coverAspect": "landscape",
+  "coverAlign": "right"
+}

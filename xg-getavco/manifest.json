@@ -1,0 +1,48 @@
+{
+  "adult": true,
+  "aliases": [
+    "getav.co"
+  ],
+  "api": 1,
+  "baseUrl": "https://getav.co/zh",
+  "capabilities": [
+    "search",
+    "suggestions",
+    "rankings"
+  ],
+  "coverAspect": "landscape",
+  "description": "getav.co：最新/热门/有码/无码/AI去码/精校字幕/4K/新片、题材、搜尋、排行榜；支援 HLS 播放（限制級）",
+  "hostSuffixes": [
+    ".getav.co",
+    ".worldstatic.com"
+  ],
+  "hosts": [
+    "getav.co",
+    "static.worldstatic.com",
+    "image.mgstage.com",
+    "image.healertanker.com"
+  ],
+  "id": "getavco",
+  "name": "GetAV",
+  "runtime": "js",
+  "version": "1.0.13",
+  "coverAlign": "right",
+  "rankings": [
+    {
+      "id": "getav-daily",
+      "name": "日榜"
+    },
+    {
+      "id": "getav-weekly",
+      "name": "周榜"
+    },
+    {
+      "id": "getav-monthly",
+      "name": "月榜"
+    },
+    {
+      "id": "getav-views",
+      "name": "最多觀看"
+    }
+  ]
+}

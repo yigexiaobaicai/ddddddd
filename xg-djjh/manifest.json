@@ -1,0 +1,25 @@
+{
+  "id": "djjh",
+  "name": "短剧聚合",
+  "version": "1.0.4",
+  "description": "短剧聚合（橙子+禁果双站），由影视仓采集脚本移植",
+  "runtime": "js",
+  "api": 1,
+  "adult": false,
+  "hosts": [
+    "api.cztvapp.com",
+    "czfxa.com",
+    "*.czfxa.com",
+    "aidrama-prod-media.b-cdn.net",
+    "sovidexc.com",
+    "*.sovidexc.com",
+    "jinguoduanju.app",
+    "*.jinguoduanju.app",
+    "rt3wjw6.com",
+    "*.rt3wjw6.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}

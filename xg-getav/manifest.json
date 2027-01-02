@@ -1,0 +1,41 @@
+{
+  "adult": true,
+  "aliases": [
+    "getav.co",
+    "getav.net"
+  ],
+  "allowEmptyCatalog": true,
+  "api": 1,
+  "baseUrl": "https://getav.co",
+  "capabilities": [
+    "search",
+    "cover"
+  ],
+  "description": "GetAV · 13 分类 · 搜索 · 封面预抓显示 · 发布页自动换线 · 默认720P优先 · v1.0.3",
+  "hosts": [
+    "getav.co",
+    "*.getav.co",
+    "getav.net",
+    "*.getav.net",
+    "getav.me",
+    "*.getav.me",
+    "getav.live",
+    "*.getav.live",
+    "getav.ws",
+    "*.getav.ws",
+    "getav.info",
+    "*.getav.info",
+    "static.worldstatic.com",
+    "worldstatic.com",
+    "*.worldstatic.com",
+    "wsrv.nl",
+    "*.wsrv.nl",
+    "jdbstatic.com",
+    "*.jdbstatic.com"
+  ],
+  "id": "getav",
+  "name": "GetAV",
+  "noHostRotation": true,
+  "runtime": "js",
+  "version": "1.0.3"
+}

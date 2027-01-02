@@ -1,0 +1,41 @@
+{
+  "adult": true,
+  "aliases": [
+    "lwncnss3api.cc"
+  ],
+  "allowEmptyCatalog": true,
+  "api": 1,
+  "baseUrl": "https://ldngksapi.cc",
+  "capabilities": [
+    "search",
+    "cover"
+  ],
+  "description": "高考模拟 · 23 分类 · 搜索 · 域名发现自动换线 · 游客 token 落盘复用 · v1.0.1 · 详情显示更新日期",
+  "hosts": [
+    "ldngksapi.cc",
+    "*.ldngksapi.cc",
+    "lagh23ksapi.cc",
+    "*.lagh23ksapi.cc",
+    "ldagwhdgpi.cc",
+    "*.ldagwhdgpi.cc",
+    "lwetasdf3api.cc",
+    "*.lwetasdf3api.cc",
+    "lwasga289api.cc",
+    "*.lwasga289api.cc",
+    "lw2wthchhaapi.cc",
+    "*.lw2wthchhaapi.cc",
+    "lwncnss3api.cc",
+    "*.lwncnss3api.cc",
+    "lw23412gaapi.cc",
+    "*.lw23412gaapi.cc",
+    "dag29jmgma1g.site",
+    "*.dag29jmgma1g.site",
+    "cloudfront.net",
+    "*.cloudfront.net"
+  ],
+  "id": "gaokao",
+  "name": "高考模拟",
+  "noHostRotation": true,
+  "runtime": "js",
+  "version": "1.0.1"
+}

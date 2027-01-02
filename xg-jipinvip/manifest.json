@@ -1,0 +1,35 @@
+{
+  "id": "jipinvip",
+  "name": "新极品资源站",
+  "version": "1.0.1",
+  "description": "新极品资源站 MacCMS V10 视频采集插件 · 29 视频分类 · 6 域名 JSON/XML 自动回退 · 图片域名自动重写 · .m3u8 优选与解析兜底",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "jipinvip1.com",
+    "*.jipinvip1.com",
+    "jipinvip.com",
+    "*.jipinvip.com",
+    "jipinvip2.com",
+    "jipinvip3.com",
+    "jipinvip4.com",
+    "jipinvip5.com",
+    "jp1009.vip",
+    "*.jp1009.vip"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "aliases": [
+    "jipinvip1.com",
+    "jipinvip.com",
+    "jipinvip2.com",
+    "jipinvip3.com",
+    "jipinvip4.com",
+    "jipinvip5.com"
+  ],
+  "baseUrl": "https://jipinvip1.com",
+  "allowEmptyCatalog": true,
+  "noHostRotation": true
+}

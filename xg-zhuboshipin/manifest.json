@@ -1,0 +1,51 @@
+{
+  "adult": true,
+  "aliases": [
+    "xx9.com"
+  ],
+  "allowEmptyCatalog": true,
+  "api": 1,
+  "baseUrl": "https://xx9.com",
+  "capabilities": [
+    "search",
+    "cover"
+  ],
+  "description": "主播视频 · 最新+34分类 · 搜索 · 封面解密显示 · 发布页自动发现接口 · 国线优先播放 · v1.0.8",
+  "hosts": [
+    "xx9.com",
+    "*.xx9.com",
+    "k5p0vw2fgfvc.xyz",
+    "p9nwmo3jdquv.xyz",
+    "93l9cunfmoc1.xyz",
+    "y9ao7140l9ui.xyz",
+    "ak8ib5fyxtww.xyz",
+    "agnuprlu6fhz.xyz",
+    "5idytkrilig6.xyz",
+    "6rl8a5qg0y7m.xyz",
+    "mr5qvcc0k438.xyz",
+    "1cjvr80fr3f7.xyz",
+    "ekt4yimnvxcf.xyz",
+    "*.ekt4yimnvxcf.xyz",
+    "y7hvaad8g.xyz",
+    "*.y7hvaad8g.xyz",
+    "my1ffbvkv8mjf6q9.top",
+    "*.my1ffbvkv8mjf6q9.top",
+    "wealwelloa.com",
+    "*.wealwelloa.com",
+    "rxjhwl.com",
+    "*.rxjhwl.com",
+    "gmdalian.com",
+    "*.gmdalian.com",
+    "almusiclub.com",
+    "*.almusiclub.com",
+    "6nkc.xyz",
+    "*.6nkc.xyz",
+    "eiqzho18ahbp.xyz",
+    "*.eiqzho18ahbp.xyz"
+  ],
+  "id": "zhuboshipin",
+  "name": "主播视频",
+  "noHostRotation": true,
+  "runtime": "js",
+  "version": "1.0.8"
+}

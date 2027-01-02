@@ -1,0 +1,17 @@
+{
+  "id": "guazi",
+  "name": "瓜子视频",
+  "version": "1.2.0",
+  "description": "瓜子视频（瓜子TV）站源，支持分类浏览、搜索、详情与在线播放",
+  "runtime": "js",
+  "api": 1,
+  "adult": false,
+  "hosts": [
+    "api.p76mu6jj.com",
+    "sdapi.r4u3kw.com",
+    "api.anctjd.com"
+  ],
+  "capabilities": [
+    "search"
+  ]
+}

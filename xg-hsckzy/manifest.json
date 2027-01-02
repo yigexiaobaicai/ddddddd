@@ -1,0 +1,47 @@
+{
+  "id": "hsckzy",
+  "name": "黄色仓库资源站",
+  "version": "1.0.1",
+  "description": "黄色仓库资源站 MacCMS V10 / SeaCMS 采集插件 · 38 视频分类 · 多域名 JSON/XML/hsckm3u8 自动回退 · 播放域名重写 · .m3u8 优选与解析兜底",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "hsckzy888.com",
+    "*.hsckzy888.com",
+    "hsckzyapi.com",
+    "*.hsckzyapi.com",
+    "hsckzy.com",
+    "*.hsckzy.com",
+    "hsckzy.vip",
+    "*.hsckzy.vip",
+    "hsckzy.xyz",
+    "*.hsckzy.xyz",
+    "hsckzy001.com",
+    "*.hsckzy001.com",
+    "hsckzy.net",
+    "*.hsckzy.net",
+    "hszyckapi.vip",
+    "*.hszyckapi.vip",
+    "jx.bfhsck.com",
+    "*.jx.bfhsck.com",
+    "hsm3.hwzcfz.com",
+    "*.hsm3.hwzcfz.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "aliases": [
+    "hsckzy888.com",
+    "hsckzyapi.com",
+    "hsckzy.com",
+    "hsckzy.vip",
+    "hsckzy.xyz",
+    "hsckzy001.com",
+    "hsckzy.net",
+    "hszyckapi.vip"
+  ],
+  "baseUrl": "https://hsckzy888.com",
+  "allowEmptyCatalog": true,
+  "noHostRotation": true
+}

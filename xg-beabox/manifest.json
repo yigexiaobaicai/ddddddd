@@ -1,0 +1,40 @@
+{
+  "id": "beabox",
+  "name": "笔盒",
+  "version": "1.1.0",
+  "description": "分类视频 · 在线搜索 · 自动换线 · 接口2封面解密 · v1.1.0",
+  "runtime": "js",
+  "api": 2,
+  "adult": true,
+  "hosts": [
+    "bh9638.top",
+    "bh8266.top",
+    "bh1478.top",
+    "bh5711.top",
+    "bh7837.top",
+    "bh3186.top",
+    "bh4066.top",
+    "bhdizhi56.com",
+    "bihe47.com",
+    "bihe54.com",
+    "bihe80.com",
+    "bihe280.com",
+    "beabox.cc",
+    "beabox.live",
+    "*.sfsssi.com",
+    "sfsssi.com",
+    "*.top"
+  ],
+  "hostSuffixes": [
+    ".sfsssi.com",
+    ".top"
+  ],
+  "capabilities": [
+    "search",
+    "cover",
+    "coverDecrypt"
+  ],
+  "baseUrl": "https://bh9638.top",
+  "allowEmptyCatalog": true,
+  "noHostRotation": true
+}

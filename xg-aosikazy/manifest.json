@@ -1,0 +1,31 @@
+{
+  "id": "aosikazy",
+  "name": "奥斯卡资源网",
+  "version": "1.0.0",
+  "description": "奥斯卡资源网 MacCMS V10 采集源 · 24 分类 · 搜索 · 主备域名与 JSON/XML 自动回退 · 老图片域名替换",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "aosikazy1.com",
+    "aosikazy3.com",
+    "aosikazy.com",
+    "*.aosikazy.com",
+    "fxfexwiudsx.com",
+    "*.fxfexwiudsx.com",
+    "sghiwygwns.com",
+    "*.sghiwygwns.com",
+    "jxmaxa.com",
+    "*.jxmaxa.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "aliases": [
+    "aosikazy3.com",
+    "aosikazy.com"
+  ],
+  "baseUrl": "https://aosikazy1.com",
+  "allowEmptyCatalog": true,
+  "noHostRotation": true
+}

@@ -1,0 +1,40 @@
+{
+  "adult": true,
+  "aliases": [
+    "k9x5o.top",
+    "i4k7a.top",
+    "c0k4v.top",
+    "u3d5n.top",
+    "e1r3v.top"
+  ],
+  "allowEmptyCatalog": true,
+  "api": 1,
+  "baseUrl": "https://www.k9x5o.top",
+  "capabilities": [
+    "search"
+  ],
+  "description": "吾色 · 12 分类 · 搜索 · 今日域名自动换线 · 探花/偷拍列表过滤 · 封面 jpg 直链 · 普通线路签名 m3u8 · 详情更新日期 · v1.0.6",
+  "hosts": [
+    "*.k9x5o.top",
+    "k9x5o.top",
+    "*.i4k7a.top",
+    "i4k7a.top",
+    "*.c0k4v.top",
+    "c0k4v.top",
+    "u3d5n.top",
+    "*.u3d5n.top",
+    "e1r3v.top",
+    "*.e1r3v.top",
+    "c0o1itlio0.com",
+    "*.c0o1itlio0.com",
+    "dt188.site",
+    "*.dt188.site"
+  ],
+  "id": "wuse",
+  "name": "吾色",
+  "noHostRotation": true,
+  "runtime": "js",
+  "version": "1.0.6",
+  "coverAspect": "landscape",
+  "coverAlign": "right"
+}
